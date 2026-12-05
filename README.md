@@ -160,3 +160,9 @@ MIT License · Maintained by [Jed (@jedliuai)](https://github.com/jedliuai)<br>
 [查看更多面向真实工作流的开源自动化工具](https://github.com/jedliuai?tab=repositories)
 
 </div>
+
+---
+
+<!-- jedliuai-footer -->
+由 [Jed杰德](https://jedliuai.com/) 维护 · 用 AI 重构工作、生活与创作。<br />
+更多我用 AI 做的工具和教程：[jedliuai.com](https://jedliuai.com/)
